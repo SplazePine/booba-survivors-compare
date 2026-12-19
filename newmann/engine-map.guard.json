@@ -1,0 +1,116 @@
+{
+  "game": "Booba Survivors - First Minute (Newmann Game Engine Build 1)",
+  "glue": "glue",
+  "devTools": [],
+  "requireBookHashes": true,
+  "parts": [
+    {
+      "part": "1. Fixed-step 60Hz game loop & seeded RNG",
+      "block": "splazeloop",
+      "version": "1.0",
+      "import": "vendor/splazeloop.js",
+      "ourId": 1,
+      "ourStatus": "ENGINE",
+      "note": "createLoop fixed step (input, logic, physics, anim, render) + mulberry32 deterministic spawns"
+    },
+    {
+      "part": "2. Vector & scalar math library",
+      "block": "math-library",
+      "version": "1.1",
+      "import": "vendor/math-library.js",
+      "ourId": 2,
+      "ourStatus": "ENGINE",
+      "note": "createMath for vector normalization, distance, clamping, and lerping"
+    },
+    {
+      "part": "3. Action-mapped keyboard input",
+      "block": "input-system",
+      "version": "1.0",
+      "import": "vendor/input-system.js",
+      "ourId": 3,
+      "ourStatus": "ENGINE",
+      "note": "createInput with WASD, Arrow keys, upgrade hotkeys 1/2/3, and restart R"
+    },
+    {
+      "part": "4. Decoupled gameplay event bus",
+      "block": "event-system",
+      "version": "1.0",
+      "import": "vendor/event-system.js",
+      "ourId": 4,
+      "ourStatus": "ENGINE",
+      "note": "createEvents for enemy:killed, player:hit, player:levelup, brute:slam, wave:brute, run:end"
+    },
+    {
+      "part": "5. Bounding-box overlap & hit detection",
+      "block": "hit-check",
+      "version": "1.0",
+      "import": "vendor/hit-check.js",
+      "ourId": 5,
+      "ourStatus": "ENGINE",
+      "note": "createHits registering hero, enemies, and XP gems for overlap checks"
+    },
+    {
+      "part": "6. Mass-weighted knockback, hitstop & squash/stretch",
+      "block": "weight-impact",
+      "version": "1.0",
+      "import": "vendor/weight-impact.js",
+      "ourId": 6,
+      "ourStatus": "ENGINE",
+      "note": "createImpact with hero:4, imp:1, brute:6 masses for authentic combat weight"
+    },
+    {
+      "part": "7. Particle bursts, trauma camera shake & hit flash",
+      "block": "effects-system",
+      "version": "1.0",
+      "import": "vendor/effects-system.js",
+      "ourId": 7,
+      "ourStatus": "ENGINE",
+      "note": "createEffects with presets for slash sparks, blood burst, slam dust, XP shimmer, brazier embers"
+    },
+    {
+      "part": "8. Dynamic 2D dungeon lighting & ambient fireflies",
+      "block": "lighting-system",
+      "version": "1.2",
+      "import": "vendor/lighting-system.js",
+      "ourId": 8,
+      "ourStatus": "ENGINE",
+      "note": "createLighting dark Seal Court ambient + flickering braziers + hero aura + createOrbitFireflies"
+    },
+    {
+      "part": "9. Contact shadows, hop bounce, breathe scale & damage popups",
+      "block": "sprite-system",
+      "version": "2.5",
+      "import": "vendor/sprite-system.js",
+      "ourId": 9,
+      "ourStatus": "ENGINE",
+      "note": "contactShadow, hopOffset, breatheScale, swingCurve, drawPopups, clearFrame"
+    },
+    {
+      "part": "10. Bounded follow camera",
+      "block": "sidescroll-camera",
+      "version": "1.1",
+      "import": "vendor/sidescroll-camera.js",
+      "ourId": 10,
+      "ourStatus": "ENGINE",
+      "note": "createCamera smooth tracking over 2048x2048 Seal Court arena"
+    },
+    {
+      "part": "11. Procedural Web Audio combat SFX",
+      "block": "audio-system",
+      "version": "1.2",
+      "import": "vendor/audio-system.js",
+      "ourId": 11,
+      "ourStatus": "ENGINE",
+      "note": "createAudio synthesized slash, hit thud, XP chime, level-up chord, brute slam"
+    },
+    {
+      "part": "12. Toast notification model & safe escaping",
+      "block": "ui-system",
+      "version": "3.1",
+      "import": "vendor/ui-system-v3.1.js",
+      "ourId": 12,
+      "ourStatus": "ENGINE",
+      "note": "createToasts and escapeText for wave banners and upgrade toasts"
+    }
+  ]
+}

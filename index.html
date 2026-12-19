@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Booba Survivors — First Minute: Newmann Engine vs Godot 4.8</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; min-height: 100%; background: radial-gradient(circle at top, #1d1024 0%, #09050c 75%);
+    color: #f6e7c8; font-family: Georgia, 'Times New Roman', serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 20px;
+  }
+  h1 { margin: 0 0 8px; font-size: 38px; letter-spacing: 2px; color: #ffe7a0; text-align: center; text-shadow: 0 3px 16px rgba(255,90,60,0.45); }
+  .sub { margin: 0 0 32px; font-size: 16px; color: #d8c098; text-align: center; max-width: 680px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; width: 100%; max-width: 780px; }
+  .card {
+    background: linear-gradient(180deg, rgba(30,16,28,0.92), rgba(14,8,16,0.94));
+    border: 2px solid #9e7139; border-radius: 12px; padding: 26px 24px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    box-shadow: 0 12px 34px rgba(0,0,0,0.65);
+  }
+  .card h2 { margin: 0 0 6px; font-size: 24px; color: #ffcf7a; }
+  .card.godot h2 { color: #7ed6ff; }
+  .tag { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #c7a97e; margin-bottom: 14px; }
+  .card p { margin: 0 0 22px; font-size: 15px; line-height: 1.5; color: #ead7b7; }
+  .btn {
+    display: inline-block; text-align: center; text-decoration: none; font-weight: bold;
+    font-size: 16px; letter-spacing: 1px; padding: 12px 20px; border-radius: 8px;
+    color: #1c0c06; background: linear-gradient(180deg, #ffe299, #cf8f3a);
+    border: 1.5px solid #fff2c8; transition: transform 0.12s ease, filter 0.12s ease;
+  }
+  .card.godot .btn { background: linear-gradient(180deg, #9ce6ff, #3898d8); color: #061824; border-color: #d4f4ff; }
+  .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+  .foot { margin-top: 28px; font-size: 13px; color: #a99272; text-align: center; }
+</style>
+</head>
+<body>
+  <h1>BOOBA SURVIVORS — FIRST MINUTE</h1>
+  <p class="sub">Identical 60-second Seal Court survival spec &middot; Identical 20 custom art assets &middot; Two engines side by side.</p>
+  <div class="grid">
+    <div class="card">
+      <div>
+        <h2>Build 1: Newmann Engine</h2>
+        <div class="tag">12 Book-Identical Engine Modules &middot; Canvas 2D</div>
+        <p>Powered by <b>splazeloop</b>, <b>math-library</b>, <b>input-system</b>, <b>event-system</b>, <b>hit-check</b>, <b>weight-impact</b>, <b>effects-system</b>, <b>lighting-system</b>, <b>sprite-system</b>, <b>sidescroll-camera</b>, <b>audio-system</b>, and <b>ui-system-v3.1</b>.</p>
+      </div>
+      <a class="btn" href="./newmann/">PLAY NEWMANN BUILD &rarr;</a>
+    </div>
+    <div class="card godot">
+      <div>
+        <h2>Build 2: Godot 4.8</h2>
+        <div class="tag">GL Compatibility &middot; Single-Threaded Web Export</div>
+        <p>Native <b>Godot 4.8</b> scene with <b>PointLight2D</b> flickering braziers, <b>CanvasModulate</b>, <b>CPUParticles2D</b>, <b>Camera2D</b> smoothing &amp; shake, <b>y_sort_enabled</b> depth sorting, and native <b>CanvasLayer</b> HUD &amp; upgrade cards.</p>
+      </div>
+      <a class="btn" href="./godot/">PLAY GODOT 4.8 BUILD &rarr;</a>
+    </div>
+  </div>
+  <div class="foot">Controls in both builds: WASD / Arrow Keys to Move &middot; Auto-Slash Crimson Blade &middot; 1 / 2 / 3 (or Click) to Pick Upgrade &middot; R to Restart</div>
+</body>
+</html>
